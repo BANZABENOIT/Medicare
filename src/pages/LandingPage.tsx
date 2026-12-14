@@ -14,7 +14,7 @@ import {
   Mail,
   ChevronRight,
   ArrowRight,
-  Lightbuld,
+  Lightbulb,
   Lock,
   UserCheck,
   CheckCircle2,
@@ -185,7 +185,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-4 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/60 text-blue-700 text-xs font-semibold">
-                <Lightbuld className="w-3.5 h-3.5 text-blue-600" />
+                <Lightbulb className="w-3.5 h-3.5 text-blue-600" />
                 <span>Système Intégré de Santé & Gestion Médicale</span>
               </div>
 
